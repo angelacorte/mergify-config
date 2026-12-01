@@ -10,7 +10,7 @@ pull_request_rules:
       - -conflict
     actions:
       update:
-        bot_account: danysk
+        bot_account: angelacorte
 
   - name: rebase-merge working updates
     conditions:
@@ -52,4 +52,4 @@ pull_request_rules:
       - -conflict
     actions:
       rebase:
-        bot_account: pianinator
+        bot_account: angelacorte
